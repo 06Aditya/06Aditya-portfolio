@@ -22,10 +22,12 @@
     "react-vertical-timeline-component": "^3.3.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node build-site.cjs && node preview.cjs",
+    "build": "node build-site.cjs",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d build",
+    "start:legacy": "react-scripts start",
+    "build:legacy": "react-scripts build"
   },
   "eslintConfig": {
     "extends": "react-app"
